@@ -28,11 +28,11 @@ required-features = ["cli"]
 chrono = { version = "0.4", default-features = false, features = ["clock"] }
 chrono-tz = "0.10"
 ureq = { version = "3.3", optional = true }
-zip = { version = "8.6", default-features = false, features = ["deflate"], optional = true }
+zip = { version = "9.10", default-features = false, features = ["deflate"], optional = true }
 
 [build-dependencies]
 ureq = "3.3"
-zip = { version = "8.6", default-features = false, features = ["deflate"] }
+zip = { version = "9.10", default-features = false, features = ["deflate"] }
 
 [package.metadata.funding]
 buy_me_a_coffee = "tn3w"
